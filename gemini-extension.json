@@ -1,0 +1,5 @@
+{
+  "name": "academic-records",
+  "version": "0.2.0",
+  "description": "Maintain academic YAML, discover updates, and add user-approved references to Zotero."
+}
